@@ -7,6 +7,15 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "cdn.magicpatterns.com",
+        pathname: "/patterns/generated-images/**",
+      },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
